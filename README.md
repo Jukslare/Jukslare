@@ -8,12 +8,6 @@
   <img src="bacariqlar.svg" width="100%" alt="JavaScript, Python, C++: çox yüksək səviyyə">
 </p>
 
-## 🎮 Discord
-
-<p align="center">
-  <img src="discord.svg" width="100%" alt="Təsdiqlənmiş Discord developeri">
-</p>
-
 <!--
   GitHub statistikası istəyirsənsə, aşağıdakı iki sətirdə İSTİFADƏÇİ_ADIN yerinə
   GitHub adını yaz və bu şərhin başındakı / sonundakı işarələri sil.
