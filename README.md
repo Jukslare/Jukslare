@@ -6,12 +6,6 @@
   <img src="reqemler.svg" width="100%" alt="6 açıq mənbəli bot, 43 Discord əmri, 3 proqramlaşdırma dili, 100% Azərbaycanca">
 </p>
 
-## 🛠️ Bacarıqlar
-
-<p align="center">
-  <img src="bacariqlar.svg" width="100%" alt="JavaScript, Python, C++: çox yüksək səviyyə">
-</p>
-
 ## 🚀 Layihələr
 
 <p align="center">
