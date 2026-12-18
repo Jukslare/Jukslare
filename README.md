@@ -2,13 +2,6 @@
   <img src="basliq.svg" width="100%" alt="Salam, xoş gəldin! JavaScript, Python və C++ developeri">
 </p>
 
-## 👨‍💻 Haqqımda
-
-- 💻 **JavaScript**, **Python** və **C++** ilə kod yazıram
-- 🤖 Discord botları hazırlayıram: moderasiya, avtomatlaşdırma, oyunlar
-- ✅ Discord-da **təsdiqlənmiş developerəm**
-- ⚡ Sürətli, səliqəli və işləyən kodu sevirəm
-
 ## 🛠️ Bacarıqlar
 
 <p align="center">
