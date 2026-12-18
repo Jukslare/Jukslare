@@ -2,22 +2,23 @@
   <img src="basliq.svg" width="100%" alt="Salam, xoş gəldin! JavaScript, Python və C++ developeri">
 </p>
 
+<p align="center">
+  <img src="reqemler.svg" width="100%" alt="6 açıq mənbəli bot, 43 Discord əmri, 3 proqramlaşdırma dili, 100% Azərbaycanca">
+</p>
+
 ## 🛠️ Bacarıqlar
 
 <p align="center">
   <img src="bacariqlar.svg" width="100%" alt="JavaScript, Python, C++: çox yüksək səviyyə">
 </p>
 
-<!--
-  GitHub statistikası istəyirsənsə, aşağıdakı iki sətirdə İSTİFADƏÇİ_ADIN yerinə
-  GitHub adını yaz və bu şərhin başındakı / sonundakı işarələri sil.
+## 🚀 Layihələr
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=İSTİFADƏÇİ_ADIN&show_icons=true&theme=tokyonight&hide_border=true" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=İSTİFADƏÇİ_ADIN&layout=compact&theme=tokyonight&hide_border=true" height="170">
-</p>
--->
-
-<p align="center">
-  <img src="son.svg" width="100%" alt="Oxuduğun üçün sağ ol!">
+  <a href="https://github.com/Jukslare/jukslare-moderation"><img src="kart-moderation.svg" width="49%" alt="jukslare-moderation"></a>
+  <a href="https://github.com/Jukslare/jukslare-stats"><img src="kart-stats.svg" width="49%" alt="jukslare-stats"></a>
+  <a href="https://github.com/Jukslare/jukslare-music"><img src="kart-music.svg" width="49%" alt="jukslare-music"></a>
+  <a href="https://github.com/Jukslare/jukslare-ticket"><img src="kart-ticket.svg" width="49%" alt="jukslare-ticket"></a>
+  <a href="https://github.com/Jukslare/jukslare-games"><img src="kart-games.svg" width="49%" alt="jukslare-games"></a>
+  <a href="https://github.com/Jukslare/jukslare-welcome"><img src="kart-welcome.svg" width="49%" alt="jukslare-welcome"></a>
 </p>
